@@ -1,0 +1,11 @@
+# Build output and downloads (published as GitHub Releases, not committed)
+*.dll
+*.zip
+dist/
+
+# Personal files that only make sense on the author's own PC
+save-backup/
+launch.sh
+*.desktop.original
+nexus/images/
+nexus/page-description.bbcode.txt
